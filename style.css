@@ -1,0 +1,335 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.site{
+    width: 1003px;
+    height: 3046px;
+    border: 1px solid black;
+    margin: 50px auto;
+}
+
+.navbar{
+    width: 1003px;
+    height: 60px;
+    /* border: 1px solid blue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    /* padding: 0 40px; */
+}
+
+.logo{
+    width: 108px;
+    height: 17px;
+}
+
+ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+.navli{
+    margin-left: 150px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: black;
+}
+
+.navbut{
+    width: 134px;
+    height: 37px;
+    background-color: rgb(79, 192, 79);
+    font-weight: 500;
+    font-size: 15px;
+    color: white;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    margin-left: -10px;
+}
+
+.header1{
+    width: 100%;
+    height: 417px;
+    /* border: 1px solid red; */
+    background-color: #F5F7FA;
+}
+.headerdiv{
+    width: 457px;
+    height: 192px;
+    /* border: 1px solid red; */
+   margin-top: 111px;
+   margin-left: 100px;
+   float: left;
+}
+
+.lesson_txt{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 45px;
+    font-weight: 600;
+    font-style: semi Bold;
+}
+.lesson_txt2{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 45px;
+    font-weight: 600;
+    font-style: semi Bold;
+    color: rgb(79, 192, 79);
+    margin-top: -10px;
+}
+
+.lessonp{
+    font-size: 11.14px;
+    color: #717171;
+    font-weight: 400;
+}
+.regbut{
+width: 90px;
+height: 37px;
+background-color:  rgb(79, 192, 79);
+border-radius: 5px;
+border: none;
+margin-top: 25px;
+color: white;
+font-size: 12px;
+font-weight: 400;
+cursor: pointer;
+}
+
+.bigphoto{
+    width: 272px;
+    height: 283px;
+    line-height: 417px;
+    margin-top: 70px;
+    margin-left: 60px;
+}
+
+.dots{
+    width: 32px;
+    height: 7px;
+    /* border: 1px solid red; */
+    display: flex;
+    position: absolute;
+    justify-content: space-between;
+    margin-left: 485.5px;
+    margin-top: 50px;
+   
+}
+.dot{
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: green;
+   
+}
+ .dot1{
+    background: #4CAF4F;
+    
+ }
+
+ .middle_txt{
+    width: 773px;
+    height: 54px;
+    /* border: 1px solid black; */
+    margin-left: 115px;
+    margin-top: 20px;
+ }
+
+ .ourtxt{
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+    color: #4D4D4D;
+ }
+ 
+ .ourp{
+    font-weight: 400;
+    font-size: 12px;
+    color: #717171;
+    text-align: center;
+ }
+
+ .midphoto{
+    width: 802px;
+    height: 68px;
+    /* border: 1px solid black; */
+    margin-left: -20px;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+ }
+
+ .midphoto img {
+    width: 28px;
+    height: 28px;
+    line-height: 68px;
+    margin-top: 20px;
+ }
+
+ .secondtxt{
+    width: 100%;
+    height: 85px;
+    /* border: 1px solid red; */
+    margin-top: 20px;
+ }
+
+ .managetxt{
+    font-size: 25.06px ;
+    font-weight: 600;
+    text-align: center;
+    color: #4D4D4D;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+ }
+  .managetxt1{
+    font-size: 25.06px ;
+    font-weight: 600;
+    text-align: center;
+    color: #4D4D4D;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+ }
+ .managetxt2{
+    font-size: 11.14px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #717171;
+    text-align: center;
+ }
+ .logos{
+    width: 100%;
+    height: 196.09689331054688px;
+    /* border: 1px solid red; */
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+ }
+
+.box{
+    width: 208px;
+    height: 182px;
+    box-shadow: 1px 1px 4px grey;
+    border-radius: 10px;
+    padding-top: 20px;
+}
+
+.square{
+    width: 34px;
+    height: 34px;
+    background-color: #E8F5E9;
+
+    border-top-left-radius: 12.53px;
+    border-top-right-radius: 3.48px;
+    border-bottom-right-radius: 6.96px;
+    border-bottom-left-radius: 3.48px;
+
+    transform: rotate(180 deg);  
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon{
+    width: 20px;
+    height: 20px;
+}
+
+
+ .icon{
+    width: 33px;
+    height: 33px;
+    align-items: center;
+ }
+
+ .memtxt{
+    font-size: 20px;
+    text-align: center;
+    color: #4D4D4D;
+    margin-top: 15px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+ }
+ .memp{
+    font-size: 9.74px;
+     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+     color: #717171;
+     text-align: center;
+     margin-top: 10px;
+ }
+
+ .lastmid{
+    width: 100%;
+    height: 301px;
+    /* border: 1px solid black; */
+    margin-top: 60px;
+ }
+
+ .frameimg{
+    width: 307px;
+    height: 301px;
+    margin-left: 10px;
+    margin-top:-70px ;
+    float: left;
+ }
+ .frametxt{
+    font-size: 25.06px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #4D4D4D;
+    margin-top: 70px;
+ }
+
+ .framep{
+    font-size: 9.74px;
+    color: #717171;
+    margin-top: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+ }
+
+ .framebut{
+    width: 105px;
+    height: 37px;
+    background-color: green;
+    color: white;
+    border: none;
+    margin-top: 20px;
+    font-size: 11px;
+    cursor: pointer;
+ }
+
+ .last{
+    width: 1000px;
+    margin-left: -115px;
+    height: 203px;
+    border: 1px solid white;
+    background-color: #F5F7FA;
+ }
+
+ .helpingtxty{
+    font-size: 25.06px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #4D4D4D;
+    margin-top: 50px;
+    margin-left: 90px;
+ }
+ span{
+    color: #4CAF4F;
+ }
+
+ .helpingp{
+    color: #18191F;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 11.14px;
+    margin-left: 90px;
+    float: left;
+
+ }
+
+ .lastbox{
+    width: 376px;
+    height: 114px;
+    /* border: 1px solid red; */
+    margin-left: 500px;
+    margin-top: -90px;
+ }
